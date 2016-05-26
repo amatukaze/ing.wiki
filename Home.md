@@ -11,7 +11,7 @@ Intelligent Naval Gun is a KanColle assistant tool, which aims to be powerful.
 ## Information
 Version: 0.1.10 (Tiramisu)
 
-You can check Changelogs
+You can check [Changelogs](https://github.com/amatukaze/IntelligentNavalGun/wiki/Changelogs)
 
 ## Requirements
 * OS: Windows 7 at least
