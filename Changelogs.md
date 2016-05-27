@@ -1,1 +1,41 @@
-* 0.1.10 (Tiramisu)
+# 0.1.10 (Tiramisu)
+## New
+* Portrait screen UI
+* Notification sound customization
+* Resources difference tooltip
+* Taskbar icon flash if there is heavily damaged ship
+* Fleet speed display
+* Ship's repair time in ship overview
+* Support fighter power of seaplane fighter
+* Resources history table
+* Font preference
+* LBAS and AS in battle information
+* Air-base tab
+* Show damage control icon next to heavily damaged ship's name in battle information
+* Anchorage repair timer
+* Prevent pane from being closed or minimized
+* Quest progress manual controller
+* Fatigue recovery notification
+* Max fatigue preference
+* More colorful morale/fatigue value
+
+## Fixed
+* A serious memory leak from many times of sortie
+* Got a black screen if the cache system is in full trust mode
+* Battle information got blank in opening night battle
+* Night battle and aerial attack showed incorrect rank
+* Equipment overview got blank with new equipment
+* Ship's name didn't update after remodelled
+* Battle information got wrong in resources node
+* Starting a sortie whose first node is battle with support expedition made battle info not work
+* There were some bugs when organizing fleet
+* Equipment count didn't update after a sortie
+
+## Modified & Improved
+* Move fleet tab into overview tab
+* Reduce CPU usage when changing equipment
+* Bigger font size
+* Show enemy fleet with different formation in one column
+* Show character ID of node only if possible
+* Hide fleet's fatigue status during a sortie
+* Show map's HP next to map name during a sortie
