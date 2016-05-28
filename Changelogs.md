@@ -1,3 +1,8 @@
+# 0.1.10.2 (Tiramisu)
+## Fixed
+* Press Alt key would make something frozen
+* Battle detail data in the database was nothing
+
 # 0.1.10 (Tiramisu)
 ## New
 * Portrait screen UI
