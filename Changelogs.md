@@ -1,3 +1,18 @@
+# 0.1.10.3 (Tiramisu)
+## Add
+Option to show battle information and drop
+Update ships' HP in overview page in battle result part
+Stay-on-top button
+
+## Modified
+All record window can automatically update
+
+## Fixed
+Error occured when playing custom notification sound
+Program would crash after a certain time when there's a squadron which is being relocating and check air-base for some times
+Failed to open screenshot tool
+Escort success event was vanished in World 1-6
+
 # 0.1.10.2 (Tiramisu)
 ## Fixed
 * Press Alt key would make something frozen
