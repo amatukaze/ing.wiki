@@ -1,3 +1,19 @@
+# 0.1.10.4 (Tiramisu)
+## Add
+* Support a new API since the lastest official update
+* Suppress refresh confirmation
+* Tooltip of fuel and bullet
+* File/folder picker in preference window
+* Some filters in ship overview
+
+## Modified
+* Use orange to plane count instead
+* Show practice XP in S rank
+* Improve performance of ship/equipment overview
+
+## Fixed
+* Battle information got wrong when the first node is whirlpool
+
 # 0.1.10.3 (Tiramisu)
 ## Add
 * Option to show battle information and drop
