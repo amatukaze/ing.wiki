@@ -1,4 +1,4 @@
-# 0.1.10.5 (Tiramisu)
+# 0.1.10.6 (Tiramisu)
 ## Add
 * Some quest progress tracking (Temporary)
 * List heavily damaged ship in warning
