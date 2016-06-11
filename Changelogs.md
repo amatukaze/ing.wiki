@@ -1,3 +1,16 @@
+# 0.1.10.5 (Tiramisu)
+## Add
+* Some quest progress tracking (Temporary)
+* List heavily damaged ship in warning
+* Show heavily damaged ship warning in map selection
+
+## Modified
+* Adapt to the lasest game update on quest system
+
+## Fixed
+* Something wrong in aviation reconnaissance node
+* Notify icon kept showing
+
 # 0.1.10.4 (Tiramisu)
 ## Add
 * Support a new API since the lastest official update
