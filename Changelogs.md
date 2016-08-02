@@ -1,3 +1,23 @@
+# 0.1.11.4 ~ 0.1.11.3 (Tiramisu)
+## Add
+# Close and refresh confirmation
+# Remember ship/equipment overview window position and selected types
+# Request blocking list
+
+## Modified
+# Add materials icon to construction and development message in status bar
+# Show count of bucket reward to expedition result message in status bar
+# New preference file storage format
+# Port modification confirmation
+
+## Fixed
+# Active quest kept showing after cancelling it in active quest page
+# No unhandled exception message dialog in browser process
+# Max plane count didn't update after being remodelled
+
+## Known Issue
+# The memory usage is more than the older versions
+
 # 0.1.10.6 (Tiramisu)
 ## Add
 * Some quest progress tracking (Temporary)
