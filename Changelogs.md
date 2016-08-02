@@ -16,7 +16,7 @@
 * Max plane count didn't update after being remodelled
 
 ## Known Issue
-* The memory usage is more than the older versions
+* It has highter memory usage than the older versions
 
 # 0.1.10.6 (Tiramisu)
 ## Add
