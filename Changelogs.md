@@ -1,3 +1,32 @@
+# 0.1.12.4 (Hopespeak)
+## Add
+* Option to decide the content of modernization message (Status growth or remainder)
+
+## Modified
+* No border blinking at the dead end node
+* Place record database in a folder named with the current version
+* Little bigger font size in status bar
+
+## Fixed
+* Cannot to mute in Win 7
+* Some users may have disabled _Network Location Awareness_ service
+
+# 0.1.12.3 ~ 0.1.12.1 (Hopespeak)
+## Add
+* Prevent a cat when the network is unavailable
+* You can enable a feature in the setting, which shows fatigue next to the ship name in the battle information
+* Filter feature for construction, development and sortie history
+* The window's border will blink when your ship get heavy damage
+* Basic part of sortie consumption record
+
+## Modified
+* More detail information in quest tab
+* Show maximum status and the remainder of status instead in modernization message
+* In ship overview, the level sorting behaves like the game
+
+## Fixed
+* The window shows different after the laptop sleeping
+
 # 0.1.11.4 ~ 0.1.11.3 (Tiramisu)
 ## Add
 * Close and refresh confirmation
